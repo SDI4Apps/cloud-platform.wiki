@@ -4,3 +4,4 @@
 * role
   * vytvoreni role mickaAdmin a mickaWrite
   * prirazeni techto roli uzivateli admin
+* odebrani jazyku
