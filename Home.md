@@ -1,3 +1,3 @@
-## TO-DOS
+## CHANGES
 
 [[Liferay]]
