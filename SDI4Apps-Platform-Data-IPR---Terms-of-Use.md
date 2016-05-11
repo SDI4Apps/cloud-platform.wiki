@@ -5,7 +5,7 @@ SDI4Apps encourages open data sharing and the following GEOSS Data Sharing Princ
 * where international instruments, national policies or legislation preclude the sharing of data as Open Data, data should be made available with minimal restrictions on use and at no more than the cost of reproduction and distribution; and 
 * all shared data, products and metadata will be made available with minimum time delay
 
-Users who publish data on the SDI4Apps Platform, agree to the following Terms of Use when they register on the Platform:
+Users who publish data on the SDI4Apps Platform, agree to the following Terms of Use from their first use of the Platform:
 
 1.	You retain any and all rights you may possess to data you input and host on the SDI4Apps Platform or data collected from others by the SDI4Apps Platform, or Services running on it, on your behalf. As a policy, SDI4Apps does not examine any of your data or enforce any of its license conditions.
 2.	You will respect all existing licenses when you merge and store datasets on the SDI4Apps Platform. The SDI4Apps Platform will not monitor nor enforce your’s or any existing data licenses.
